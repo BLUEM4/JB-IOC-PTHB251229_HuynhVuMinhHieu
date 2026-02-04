@@ -14,7 +14,7 @@ create table Customer(
 create table Room(
 	room_id VARCHAR(5) PRIMARY KEY,
 	room_type VARCHAR(50) NOT NULL,
-	room_price DECIMAL(10,2) NOT NULL UNIQUE,
+	room_price DECIMAL(10,2) NOT NULL,
 	room_status VARCHAR(20) NOT NULL,
 	room_area INT NOT NULL
 );
